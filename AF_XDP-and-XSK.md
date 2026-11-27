@@ -74,7 +74,7 @@ At startup, half of the frames (at most `nic.fill_queue_size`) are put on the FI
 once, and the rest form the socket's **frame pool**, used to transmit and to refill FILL. At any moment a frame is in
 exactly one place:
 
-<img width="1024" height="512" alt="image" src="https://github.com/user-attachments/assets/32061901-e16d-47ce-8563-a3e4179ba23e" />
+<img width="1024" height="360" alt="image" src="https://github.com/user-attachments/assets/32061901-e16d-47ce-8563-a3e4179ba23e" />
 
 1. **FILL**: handed to the kernel, waiting for a packet.
 2. **RX**: holding a received packet, waiting for the capture thread.
