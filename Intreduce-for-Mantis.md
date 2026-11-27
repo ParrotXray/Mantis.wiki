@@ -25,7 +25,7 @@ External components:
 The main program is written in Rust. It combines eBPF XDP packet processing with a deep learning model and Suricata
 rule matching.
 
-<img width="512" height="512" alt="image" src="https://github.com/user-attachments/assets/a3465f7b-e3a0-4753-871a-f32b20b39a00" />
+<img width="512" height="400" alt="image" src="https://github.com/user-attachments/assets/a3465f7b-e3a0-4753-871a-f32b20b39a00" />
 
 1. **XDP (kernel)**: an eBPF program on each NIC applies the blacklist, TCP flag anomaly checks and network isolation
    first. TCP and UDP then go to an AF_XDP socket; everything else (ARP, ICMP, VLAN, ...) is forwarded straight to the
