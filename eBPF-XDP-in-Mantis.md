@@ -47,7 +47,7 @@ to the stack: every frame ends as a drop, a redirect to an AF_XDP socket, or a r
 Each NIC has its own XDP program. The two programs are the same code with their own maps. The work is split into
 small programs linked by **tail calls**, which keeps each one simple enough for the verifier:
 
-<img width="2654" height="3170" alt="image" src="https://github.com/user-attachments/assets/e3261d03-e461-4dc5-9305-84df492f8c35" />
+<img width="500" height="610" alt="image" src="https://github.com/user-attachments/assets/3cf1df42-2f76-4b7f-81f6-d0f6a2d152f9" />
 
 1. **Network isolation**: a single flag that drops every frame in both directions. It is the emergency kill switch
    of the web UI, and it is checked before anything else.
