@@ -90,7 +90,7 @@ frame's decision above depends on those threads being alive (the heartbeat check
 their packet memory work is described in [[AF_XDP and XSK|AF_XDP-and-XSK]].
 
 When XDP is not attached at all (Mantis stopped, crashed or restarting), the two NICs fall back to a plain Linux
-bridge, which forwards everything. See [[Introduction to Mantis|Introduction-to-Mantis]].
+bridge, which forwards everything. See [[Intreduce for Mantis|Intreduce-for-Mantis]].
 
 ## NIC settings Mantis relies on
 
